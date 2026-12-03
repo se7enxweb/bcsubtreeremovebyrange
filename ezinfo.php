@@ -14,6 +14,7 @@ class bcsubtreeremovebyrangeInfo
         return array(
                'Name' => "<a href='http://projects.ez.no/bcsubtreeremovebyrange'>BC Subtree Remove By Range</a>",
                'Version' => "0.0.1",
+               'Official status' => "Approved",
                'Copyright' => "Copyright (C) 1999 - 2011 <a href='http://ez.no'>eZ Systems AS</a> and <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
                'Author' => "Brookins Consulting",
                'License' => "GNU General Public License"
